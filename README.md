@@ -2,7 +2,7 @@
 
 This repository provides **RestGuard for IntelliJ IDEA**. It includes the plugin frontend, a backend supported by collaborating agents, and the optional ModelOps model server.
 
-RestGuard detects **Poor REST API Design (PRAD)** and **CRUDY Interface** smells in Maven-based Java Spring microservices. Developers can scan a project, microservice, or individual API, then review and apply refactoring proposals, run Maven verification, and revert edits from the IDE.
+RestGuard detects **Poor REST API Design (PRAD)** and **CRUDY Interface (CRUDY)** smells in Maven-based Java Spring microservices. Developers can scan a project, microservice, or individual API, then review and apply refactoring proposals, run Maven verification, and revert edits from the IDE.
 
 [简体中文](README.zh-CN.md)
 

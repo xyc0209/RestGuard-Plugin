@@ -2,7 +2,7 @@
 
 本仓库提供面向 IntelliJ IDEA 的 **RestGuard 插件**。仓库包含插件前端、由多个 Agent 协作的后端，以及可选的 ModelOps 模型服务。
 
-RestGuard 面向使用 Maven 构建的 Java Spring 微服务，支持按项目、微服务或单个 API 检测 **Poor REST API Design（PRAD）** 和 **CRUDY Interface**。开发者可以在 IDE 中审阅重构方案、应用修改、运行 Maven 验证，并在需要时撤销修改。
+RestGuard 面向使用 Maven 构建的 Java Spring 微服务，支持按项目、微服务或单个 API 检测 **Poor REST API Design（PRAD）** 和 **CRUDY Interface（CRUDY）**。开发者可以在 IDE 中审阅重构方案、应用修改、运行 Maven 验证，并在需要时撤销修改。
 
 [English](README.md)
 
