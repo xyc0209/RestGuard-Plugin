@@ -1,0 +1,20 @@
+[ {
+    "Poor REST API Design": {
+        "description": "Poor REST API Design is a type of microservice bad smell related to API design. It refers to the improper or unreasonable use of RESTful-style API design in a microservices architecture. Examples include inconsistent naming conventions, unclear API naming, inappropriate use of HTTP methods (GET, POST, PUT, DELETE, etc.) that do not align with business logic, improper versioning or maintenance of APIs, making backward compatibility difficult, and failure to provide appropriate error status codes, error messages, or error handling mechanisms, leading to clients being unable to accurately identify and handle errors.",
+        "characteristics": {
+             "Rule (1) HTTP method misuse": "HTTP methods do not conform to REST semantics (e.g., using GET for delete operations).",
+             "Rule (2) Verb-based URL in annotation": "The HTTP endpoint URL specified in method-level annotations (e.g., @PostMapping, @GetMapping, @PutMapping, @DeleteMapping) contains an explicit CRUD-style verb such as create, add, insert, get, fetch, query, update, modify, edit, delete, or remove.",
+             "Rule (3) Improper status code usage": "Improper use of error status codes (e.g., returning 200 OK for all requests).",
+             "Rule (4) Chaotic versioning": "Chaotic version management (e.g., mixing `/v1/` and `/v2/`)."
+        }
+    }
+   },
+   {"CRUDY Interface":{
+        "description": "CRUDY Interface refers to API designs that expose RPC-like, fine-grained CRUD operations instead of resource-oriented RESTful endpoints.",
+        "characteristics": {
+      "Rule (1) Verb-based URL in annotation": "The HTTP endpoint URL specified in method-level annotations (e.g., @PostMapping, @GetMapping, @PutMapping, @DeleteMapping) contains an explicit CRUD-style verb such as create, add, insert, get, fetch, query, update, modify, edit, delete, or remove.",
+      "Rule (2) Anemic service implementation": "The corresponding service-layer method performs only a single direct repository or DAO operation and contains no conditional logic, workflow orchestration, or domain-specific behavior."
+        }
+    }
+   }
+]

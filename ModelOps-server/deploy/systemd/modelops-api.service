@@ -1,0 +1,17 @@
+[Unit]
+Description=ModelOps API and inference gateway
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=modelops
+WorkingDirectory=/opt/modelops
+Environment=PYTHONUNBUFFERED=1
+ExecStart=/opt/modelops/.venv/bin/python -m modelops api
+Restart=on-failure
+RestartSec=3
+
+[Install]
+WantedBy=multi-user.target
+

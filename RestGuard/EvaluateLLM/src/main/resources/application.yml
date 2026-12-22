@@ -1,0 +1,5 @@
+spring:
+  application:
+    name: evaluateService
+server:
+  port: 8085

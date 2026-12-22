@@ -1,0 +1,17 @@
+<idea-plugin>
+  <id>org.restguard.idea</id>
+  <name>RestGuard</name>
+  <vendor>MBS TEAM</vendor>
+  <description>Live REST API smell analysis with project scanning, guided refactoring, and Maven verification.</description>
+  <depends>com.intellij.modules.platform</depends>
+  <depends>com.intellij.java</depends>
+  <extensions defaultExtensionNs="com.intellij">
+    <iconMapper mappingFile="RestGuardIconMappings.json"/>
+    <toolWindow id="RestGuard" anchor="right" icon="/icons/restguard.svg" factoryClass="org.restguard.idea.RestGuardToolWindowFactory"/>
+    <applicationConfigurable id="org.restguard.idea.settings" displayName="RestGuard" parentId="tools" instance="org.restguard.idea.RestGuardConfigurable"/>
+    <applicationService serviceImplementation="org.restguard.idea.RestGuardSettings"/>
+    <localInspection language="JAVA" shortName="RestGuardSmell" displayName="RestGuard REST API smell"
+                     groupName="RestGuard" enabledByDefault="true" level="WARNING"
+                     implementationClass="org.restguard.idea.RestGuardSmellInspection"/>
+  </extensions>
+</idea-plugin>

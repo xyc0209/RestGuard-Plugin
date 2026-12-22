@@ -1,0 +1,33 @@
+# Local credentials and model configuration
+docs/restguard-models.local.json
+docs/API_KEY.md
+.env
+.env.*
+!ModelOps-server/.env.example
+
+# Keep local model assets out of Git. Publish the two adapter ZIPs via Git LFS.
+weights/
+adapters/
+*_lora.zip
+*.safetensors
+*.gguf
+adapter_model.bin
+!/weights/
+/weights/*
+!/weights/qwen_detect_lora.zip
+!/weights/qwen_refactor_lora.zip
+
+# Build and runtime output
+.gradle/
+.gradle-user/
+idea-plugin/.gradle/
+idea-plugin/.intellijPlatform/
+idea-plugin/build/
+RestGuard/**/target/
+workspace/
+*.log
+__pycache__/
+*.py[cod]
+.venv/
+.venv-*/
+.idea/

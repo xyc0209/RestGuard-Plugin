@@ -1,0 +1,27 @@
+{
+  "modelops": {
+    "base_url": "http://127.0.0.1:8000/v1",
+    "api_key": "",
+    "api_key_env": "MODELOPS_INFERENCE_TOKEN"
+  },
+  "public_llm": {
+    "api_key": "",
+    "api_key_env": "RESTGUARD_LLM_API_KEY",
+    "base_url": "https://YOUR_OPENAI_COMPATIBLE_GATEWAY/v1",
+    "model": "gpt-5.2"
+  },
+  "assurance_llm": {
+    "api_key": "",
+    "api_key_env": "RESTGUARD_ASSURANCE_LLM_API_KEY",
+    "base_url": "https://YOUR_OPENAI_COMPATIBLE_GATEWAY/v1",
+    "model": "claude-opus-4-8"
+  },
+  "analysis": {
+    "provider": "modelops",
+    "model": "QWEN-D-SFT"
+  },
+  "refactor": {
+    "provider": "modelops",
+    "model": "QWEN-R-SFT"
+  }
+}

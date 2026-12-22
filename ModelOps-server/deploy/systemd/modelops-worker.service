@@ -1,0 +1,20 @@
+[Unit]
+Description=ModelOps persistent deployment worker
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=modelops
+WorkingDirectory=/opt/modelops
+Environment=PYTHONUNBUFFERED=1
+ExecStart=/opt/modelops/.venv/bin/python -m modelops worker
+# Inference children must survive worker restarts. Stop deployments through the API/UI.
+KillMode=process
+Restart=on-failure
+RestartSec=3
+TimeoutStopSec=15
+
+[Install]
+WantedBy=multi-user.target
+
